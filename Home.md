@@ -12,6 +12,7 @@ To provide variation in the dynamics of the scene, we will randomly generate the
 
 ##Basic Mathematics Involved :- 
 We use Gerstner Waves to model our waves whose equations are given by :-  
+
 ![](http://http.developer.nvidia.com/GPUGems/elementLinks/013equ01.jpg)
 
 where,  
