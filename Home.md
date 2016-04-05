@@ -30,6 +30,15 @@ We generate multiple wave trains (10 in our case) at initialization all with dif
 ##### Wavelength
 We select a median wavelength and generate random wavelengths between half and double that length.
 
-##### frequency
+##### Frequency
 Given frequency we can calculate the frequency as :-  
 ![](http://http.developer.nvidia.com/GPUGems/elementLinks/ch01_eqn018.jpg)
+
+##### Amplitude
+we set a ratio of amplitude to wavelength in accordance with the formula w * A < 1, and use that ratio throughout to calculate the Amplitude.
+
+##### Direction
+We set a wind vector at the initialization, and calcuate the the direction randomly within a constant angle of the wind direction.
+
+##### Speed
+Speed is independent of all other variables, we can choose any random value for that, although here, I have taken the speed to be predefined constant thorughout the simulation
