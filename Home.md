@@ -15,6 +15,7 @@ To provide variation in the dynamics of the scene, we will randomly generate the
 
 where,
 Q - A parameter that controls the steepness of the waves.
+
 A - Amplitude.
 D - Direction vector of the wave.
 w - frequency (relates to wavelength(L) as 2p/L)
@@ -22,11 +23,13 @@ w - frequency (relates to wavelength(L) as 2p/L)
 ![](http://http.developer.nvidia.com/GPUGems/elementLinks/phase-constant.jpg) 
 
 
+
 Wavelength (L): the crest-to-crest distance between waves in world space. Wavelength L relates to frequency w as w = 2p/L.
 Amplitude (A): the height from the water plane to the wave crest.
 Speed (S): the distance the crest moves forward per second. It is convenient to express speed as phase-constant  phase-constant.jpg , where phase-constant.jpg = S x 2p/L.
 Direction (D ): the horizontal vector perpendicular to the wave front along which the crest travels.
 Then the state of each wave as a function of horizontal position (x, y) and time (t) is defined as:
+
 
 
 
