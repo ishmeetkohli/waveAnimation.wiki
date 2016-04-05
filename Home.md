@@ -11,6 +11,7 @@ To provide variation in the dynamics of the scene, we will randomly generate the
 
 
 ##Basic Mathematics Involved :- 
+We use Gerstner Waves to model our waves whose equations are given by :-  
 ![](http://http.developer.nvidia.com/GPUGems/elementLinks/013equ01.jpg)
 
 where,  
@@ -60,3 +61,9 @@ Since each vertex is shared among around 8 triangles, we average out the normals
 For the shading the mesh I have used a reflection model in which the mesh reflects the environment as per the normal of each vertex. In my shader, I cast a ray from the position of the camera towards the node position which bounces of the surface making an equal angle of reflection as incidence angle with respect to the normal (as shown in the image) of the node to get the pixel value of the texture around our wave (Here I have used a skybox to bound the environment).
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Cube_mapped_reflection_example.jpg/220px-Cube_mapped_reflection_example.jpg)
+
+
+## References
+1. http://http.developer.nvidia.com/GPUGems/gpugems_ch01.html
+2. http://www-evasion.imag.fr/Publications/2002/HNC02/wavesSCA.pdf
+3. http://www-labs.iro.umontreal.ca/~poulin/fournier/papers/p75-fournier.pdf
