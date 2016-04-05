@@ -55,3 +55,6 @@ v1.normal = v2.normal = v3.normal = normal
 Since each vertex is shared among around 8 triangles, we average out the normals and then normalize them as shown in the figure.
 
 ![](http://www.lighthouse3d.com/opengl/terrain/tnormals.gif)
+
+## Shading
+For the shading the mesh I have used a reflection model in which the mesh reflects the environment as per the normal of each vertex. In my shader, I cast a ray in the direction of the node normal to get the pixel value of the texture around our wave (Here I have used a skybox to bound the environment).
