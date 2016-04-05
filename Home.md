@@ -27,9 +27,9 @@ We generate multiple wave trains (10 in our case) at initialization all with dif
 
 ##Choosing the parameters
 
-### Wavelength
+###### Wavelength
 We select a median wavelength and generate random wavelengths between half and double that length.
 
-### frequency
-Given frequency we can calculate the frequency as :-
+###### frequency
+Given frequency we can calculate the frequency as :-  
 ![](http://http.developer.nvidia.com/GPUGems/elementLinks/ch01_eqn018.jpg)
