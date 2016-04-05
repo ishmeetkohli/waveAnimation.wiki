@@ -14,11 +14,12 @@ To provide variation in the dynamics of the scene, we will randomly generate the
 ![](http://http.developer.nvidia.com/GPUGems/elementLinks/013equ01.jpg)
 
 where,  
-Q - A parameter that controls the steepness of the waves.  
-A - Amplitude.  
-D - Direction vector of the wave.  
+Q - A parameter that controls the steepness of the waves  
+A - Amplitude  
+D - Direction vector of the wave  
 w - frequency (relates to wavelength(L) as 2p/L)  
 (x,y) - Initial position of the node on x,y plane  
-![](http://http.developer.nvidia.com/GPUGems/elementLinks/phase-constant.jpg) -  phase constant (related to speed(S) as S x 2p/L)
+![](http://http.developer.nvidia.com/GPUGems/elementLinks/phase-constant.jpg) -  phase constant (related to speed(S) as S x 2p/L)  
+t - time
 
-
+##Wave Trains
