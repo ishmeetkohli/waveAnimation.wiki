@@ -45,8 +45,9 @@ Speed is independent of all other variables, we can choose any random value for 
 
 ## Normals
 We can calculate the normal for each vertex using the three vertices(v1,v2,v3) of the triangle by using this method :-  
-`   u = v1-v3  
-    v = v1-v2  
-    normal = u X v  
-    v1.normal = v2.normal = v3.normal = normal    
-`
+```python
+u = v1-v3  
+v = v1-v2  
+normal = u X v  
+v1.normal = v2.normal = v3.normal = normal    
+```
