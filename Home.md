@@ -17,10 +17,19 @@ where,
 Q - A parameter that controls the steepness of the waves  
 A - Amplitude  
 D - Direction vector of the wave  
-w - frequency (relates to wavelength(L) as 2p/L)  
+w - frequency (relates to wavelength(L) as square root of gravity x 2p/L)  
 (x,y) - Initial position of the node on x,y plane  
 ![](http://http.developer.nvidia.com/GPUGems/elementLinks/phase-constant.jpg) -  phase constant (related to speed(S) as S x 2p/L)  
 t - time
 
 ##Wave Trains
 We generate multiple wave trains (10 in our case) at initialization all with different parameters and slowly fade in all the trains. The final position of each node is calculated by adding all the wave trains and reaching a final result. We set a **life** for each of the wave train and fade out the wave train when its life ends. Following this approach, old wave trains keep on dying away and new wave trains keep on generating giving a random look to the ocean surface.
+
+##Choosing the parameters
+
+### Wavelength
+We select a median wavelength and generate random wavelengths between half and double that length.
+
+### frequency
+Given frequency we can calculate the frequency as :-
+![](http://http.developer.nvidia.com/GPUGems/elementLinks/ch01_eqn018.jpg)
