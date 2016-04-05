@@ -68,3 +68,4 @@ For the shading the mesh I have used a reflection model in which the mesh reflec
 1. http://http.developer.nvidia.com/GPUGems/gpugems_ch01.html
 2. http://www-evasion.imag.fr/Publications/2002/HNC02/wavesSCA.pdf
 3. http://www-labs.iro.umontreal.ca/~poulin/fournier/papers/p75-fournier.pdf
+4. http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=852321&tag=1
