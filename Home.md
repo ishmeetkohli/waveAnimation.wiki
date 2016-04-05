@@ -57,4 +57,6 @@ Since each vertex is shared among around 8 triangles, we average out the normals
 ![](http://www.lighthouse3d.com/opengl/terrain/tnormals.gif)
 
 ## Shading
-For the shading the mesh I have used a reflection model in which the mesh reflects the environment as per the normal of each vertex. In my shader, I cast a ray in the direction of the node normal to get the pixel value of the texture around our wave (Here I have used a skybox to bound the environment).
+For the shading the mesh I have used a reflection model in which the mesh reflects the environment as per the normal of each vertex. In my shader, I cast a ray from the position of the camera towards the node position which bounces of the surface making an equal angle of reflection as incidence angle with respect to the normal (as shown in the image) of the node to get the pixel value of the texture around our wave (Here I have used a skybox to bound the environment).
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Cube_mapped_reflection_example.jpg/220px-Cube_mapped_reflection_example.jpg)
