@@ -51,3 +51,7 @@ v = v1-v2
 normal = u X v  
 v1.normal = v2.normal = v3.normal = normal    
 ```
+
+Since each vertex is shared among around 8 triangles, we average out the normals and then normalize them as shown in the figure.
+
+![](http://www.lighthouse3d.com/opengl/terrain/tnormals.gif)
