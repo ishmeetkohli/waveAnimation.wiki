@@ -15,11 +15,12 @@ To provide variation in the dynamics of the scene, we will randomly generate the
 
 where,
 Q - A parameter that controls the steepness of the waves.
-A - Amplitude
-D - Direction vectorof the wave
+A - Amplitude.
+D - Direction vector of the wave.
+w - frequency (relates to wavelength(L) as 2p/L)
+(x,y) - Initial position of the node on x,y plane
+![](http://http.developer.nvidia.com/GPUGems/elementLinks/phase-constant.jpg) 
 
-
-***
 
 Wavelength (L): the crest-to-crest distance between waves in world space. Wavelength L relates to frequency w as w = 2p/L.
 Amplitude (A): the height from the water plane to the wave crest.
