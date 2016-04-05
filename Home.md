@@ -63,6 +63,8 @@ For the shading the mesh I have used a reflection model in which the mesh reflec
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Cube_mapped_reflection_example.jpg/220px-Cube_mapped_reflection_example.jpg)
 
+## Results
+[https://youtu.be/amdSdJDLiLM](https://youtu.be/amdSdJDLiLM)
 
 ## References
 1. http://http.developer.nvidia.com/GPUGems/gpugems_ch01.html
